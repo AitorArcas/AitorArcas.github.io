@@ -17,6 +17,8 @@ recuperar y cuánto margen dejar para el final.
 
 ## Cómo funciona
 
+<iframe src="/media/pacing-calculator/TTPacingAnimacion.html" title="Animación de TT Pacing Optimizer" loading="lazy" sandbox="allow-scripts" style="width:100%;  aspect-ratio:4/3;border:0;border-radius:8px"></iframe>
+
 Subes el GPX de la etapa, introduces tu FTP, tu W', tu CdA y el resto de datos
 del perfil, eliges la fuente de viento y la app devuelve un plan completo de
 potencia y velocidad tramo a tramo:
